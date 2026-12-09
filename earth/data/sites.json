@@ -1,0 +1,38 @@
+{
+ "radius": 6371000.0,
+ "hmin": 0.0,
+ "hmax": 7194.48291015625,
+ "colourMeanDN": 61.332210540771484,
+ "sites": {
+  "everest": {
+   "name": "Mount Everest",
+   "lat": 27.988,
+   "lon": 86.925
+  },
+  "grandcanyon": {
+   "name": "Grand Canyon",
+   "lat": 36.1,
+   "lon": 247.9
+  },
+  "ksc": {
+   "name": "Kennedy Space Center",
+   "lat": 28.573,
+   "lon": 279.35
+  },
+  "fuji": {
+   "name": "Mount Fuji",
+   "lat": 35.36,
+   "lon": 138.73
+  },
+  "alps": {
+   "name": "Matterhorn · Alps",
+   "lat": 45.976,
+   "lon": 7.658
+  },
+  "rio": {
+   "name": "Rio de Janeiro",
+   "lat": -22.95,
+   "lon": 316.79
+  }
+ }
+}

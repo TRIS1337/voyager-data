@@ -1,0 +1,38 @@
+{
+ "radius": 6051000.0,
+ "hmin": -2886.0,
+ "hmax": 11584.2265625,
+ "colourMeanDN": 127.5279312133789,
+ "sites": {
+  "maat": {
+   "name": "Maat Mons",
+   "lat": 0.5,
+   "lon": 194.6
+  },
+  "maxwell": {
+   "name": "Maxwell Montes",
+   "lat": 65.2,
+   "lon": 3.3
+  },
+  "venera13": {
+   "name": "Venera 13 landing site",
+   "lat": -7.55,
+   "lon": 303.69
+  },
+  "sapas": {
+   "name": "Sapas Mons",
+   "lat": 8.5,
+   "lon": 188.3
+  },
+  "lakshmi": {
+   "name": "Lakshmi Planum",
+   "lat": 68.6,
+   "lon": 339.3
+  },
+  "sif": {
+   "name": "Sif Mons",
+   "lat": 22.0,
+   "lon": 352.4
+  }
+ }
+}

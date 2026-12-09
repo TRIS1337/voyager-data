@@ -1,0 +1,41 @@
+{
+ "ppd": 256,
+ "sites": {
+  "caloris": {
+   "rows": 2048,
+   "cols": 2402,
+   "latTop": 35.5,
+   "lonLeft": 158.0078125
+  },
+  "rachmaninoff": {
+   "rows": 2048,
+   "cols": 2311,
+   "latTop": 31.6015625,
+   "lonLeft": 53.0859375
+  },
+  "kuiper": {
+   "rows": 2048,
+   "cols": 2089,
+   "latTop": -7.3515625,
+   "lonLeft": 324.51953125
+  },
+  "hokusai": {
+   "rows": 2048,
+   "cols": 3843,
+   "latTop": 61.80078125,
+   "lonLeft": 9.29296875
+  },
+  "carnegie": {
+   "rows": 2048,
+   "cols": 3801,
+   "latTop": 61.3984375,
+   "lonLeft": 298.078125
+  },
+  "prokofiev": {
+   "rows": 2048,
+   "cols": 4096,
+   "latTop": 89.80078125,
+   "lonLeft": 289.1015625
+  }
+ }
+}

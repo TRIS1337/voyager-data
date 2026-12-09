@@ -1,0 +1,38 @@
+{
+ "radius": 2439400.0,
+ "hmin": -10757.0,
+ "hmax": 8955.0,
+ "colourMeanDN": 89.31102752685547,
+ "sites": {
+  "caloris": {
+   "name": "Caloris Basin",
+   "lat": 31.5,
+   "lon": 162.7
+  },
+  "rachmaninoff": {
+   "name": "Rachmaninoff basin",
+   "lat": 27.6,
+   "lon": 57.6
+  },
+  "kuiper": {
+   "name": "Kuiper crater",
+   "lat": -11.35,
+   "lon": 328.6
+  },
+  "hokusai": {
+   "name": "Hokusai crater",
+   "lat": 57.8,
+   "lon": 16.8
+  },
+  "carnegie": {
+   "name": "Carnegie Rupes",
+   "lat": 57.4,
+   "lon": 305.5
+  },
+  "prokofiev": {
+   "name": "Prokofiev crater · polar ice",
+   "lat": 85.8,
+   "lon": 297.1
+  }
+ }
+}
