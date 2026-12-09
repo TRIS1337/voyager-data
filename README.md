@@ -26,3 +26,4 @@ in the main repository, in the same layout as Mars and the Moon:
   Gaps in Magellan's coverage (~2 % of the planet) are filled by a smooth blend of their edges, with no invented detail.
 - **Earth** — heights: NOAA NCEI *ETOPO 2022* 60 arc-second ice-surface model (the sea surface is used as the ground
   over the oceans). Colour: NASA Earth Observatory *Blue Marble Next Generation*, December 2004, topography version.
+  Night lights: NASA Earth Observatory *Black Marble 2016* (VIIRS, 3 km grey map), `earth/textures/8k_earth_night.jpg`.
